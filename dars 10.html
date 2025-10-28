@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dars 10.css">
+
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container" role="navigation" aria-label="Bosh sahifa navigatsiyasi">
+        <h1>logo</h1>
+        
+        
+
+    
+      <div class="search-wrap">
+        <form class="search" role="search" aria-label="Mahsulot qidiruvi" onsubmit="event.preventDefault(); doSearch();">
+          <input id="search-input" type="search" placeholder="Mahsulot yoki brend qidiring..." aria-label="Qidiruv" />
+          <button type="submit" aria-label="Qidiruvni boshlash">Qidirish</button>
+        </form>
+      </div>
+
+       <div class="header-buttons">
+         <button onclick="cartBtn" class="cartBtn">
+           Savat
+           <span id="cartCount" class="badge">0</span>
+         </button>
+
+    <button id="loginBtn">Sign in</button>
+  </div>
+
+    </header>
+    <main id="prodacts" class="prodacts">
+
+    </main>
+ 
+<div class="modal" id="loginModal">
+  <div class="close" onclick="closeModal()">×</div>
+  <div class="modal-content">
+    <h3>Kirish</h3>
+    <input type="text" id="username" placeholder="Foydalanuvchi nomi">
+    <input type="password" id="password" placeholder="Parol">
+    <button onclick="login()">login</button>
+  </div>
+</div>
+<div id="cartModal" class="cart-modal">
+  <div class="cart-content">
+    <h3>Savatdagi mahsulotlar</h3>
+    <div id="cartItems"></div>
+
+  </div>
+</div>
+
+
+
+        <script src="dars 10.js"></script>
+        <script src="adminka.js"></script>
+</body>
+</html>
